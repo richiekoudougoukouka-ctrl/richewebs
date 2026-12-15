@@ -1,38 +1,35 @@
 backend:
   name: git-gateway
   branch: main
-
-media_folder: "images/uploads"
-public_folder: "/images/uploads"
-
+media_folder: images/uploads
+public_folder: /images/uploads
 collections:
-    - name: "activites"
-    label: "📸 Mes Activités"
+    - name: activites
+    label: Mes Activites
     files:
-            - file: "data/activites.json"
-        label: "Liste Activités"
-        name: "activites"
+            - file: data/activites.json
+        label: Liste Activites
+        name: activites
         fields:
-                    - label: "Liste"
-            name: "items"
-            widget: "list"
+                    - label: Liste
+            name: items
+            widget: list
             fields:
-                            - {label: "Titre", name: "titre", widget: "string"}
-                            - {label: "Photo", name: "photo", widget: "image"}
-                            - {label: "Description", name: "description", widget: "text", required: false}
-
-    - name: "ordinateurs"
-    label: "💻 Ordinateurs Disponibles"
+                            - {label: Titre, name: titre, widget: string}
+                            - {label: Photo, name: photo, widget: image}
+                            - {label: Description, name: description, widget: text, required: false}
+    - name: ordinateurs
+    label: Ordinateurs Disponibles
     files:
-            - file: "data/ordinateurs.json"
-        label: "Liste Ordinateurs"
-        name: "ordinateurs"
+            - file: data/ordinateurs.json
+        label: Liste Ordinateurs
+        name: ordinateurs
         fields:
-                    - label: "Liste"
-            name: "items"
-            widget: "list"
+                    - label: Liste
+            name: items
+            widget: list
             fields:
-                            - {label: "Nom du PC", name: "titre", widget: "string"}
-                            - {label: "Photo", name: "photo", widget: "image"}
-                            - {label: "Description", name: "description", widget: "text", required: false}
-                            - {label: "Prix", name: "prix", widget: "string", hint: "Ex: 150.000 FCFA"}
+                            - {label: Nom du PC, name: titre, widget: string}
+                            - {label: Photo, name: photo, widget: image}
+                            - {label: Description, name: description, widget: text, required: false}
+                            - {label: Prix, name: prix, widget: string}
